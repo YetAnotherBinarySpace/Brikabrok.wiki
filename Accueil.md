@@ -1,1 +1,1 @@
-Welcome to the Brikabrok wiki!
+![](https://i.imgur.com/kUsGDKl.png)
