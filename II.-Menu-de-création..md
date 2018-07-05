@@ -60,6 +60,11 @@ Il vous suffit de mettre ici le type de données de ce que vous voulez rajouter.
 "Autres" pour un gob normal.
 "Catégorie" si cela doit être une catégorie.
 
+## Champ "Résultat" ( PAS A REMPLIR )
+
+Un champ de développement peu utile dans la plupart des cas.
+Il permet de retourner une ligne facilement insérable dans un array lua.
+
 
 ### Anims
 
@@ -77,3 +82,9 @@ En ce qui concerne le champ "Icône", pour remplir ce champ, vous pouvez cliquer
 Il ne vous plus qu'à taper votre recherche dans la nouvelle fenêtre, sélectionner l'icône qui vous plaît et cliquez sur le bouton portant le même nom et tous les champs seront automatiquement pour vous.
 
 ![](https://i.imgur.com/4wQiUwM.png)
+
+
+## Champ "Résultat" ( PAS A REMPLIR )
+
+Un champ de développement peu utile dans la plupart des cas.
+Il permet de retourner une ligne facilement insérable dans un array lua.
