@@ -1,4 +1,7 @@
 **Vous vous demandez comment utiliser le menu d'ajout de contenu pour faire vos propres listes ? Vous sonnez à la bonne porte.**
+
+**Cette interface est accessible par la commande /bkbdev**
+
 ### Spells
 
 L'interface d'ajout des spells se présente de la manière suivante : 
