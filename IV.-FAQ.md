@@ -27,5 +27,5 @@ _Disponible dès la version 1.0.2 ( un message d'erreur apparaîtra si vous n'av
 
 Comme dit dans le post forum, ces "listes" ne sont que des "placeholders" fait par des contributeurs de l'addon et sont sujettes à remplacement.
 
-Si vous souhaitez contribuer au nouvelle liste, vous pouvez vous rendre ici : https://docs.google.com/forms/d/e/1FAIpQLSdZ_mXBFLzsgkrMHiyleDZSHxT-f2fFBGefrh-V8XghygSGjA/viewform?fbzx=4671588618657715000
+Si vous souhaitez contribuer aux nouvelles listes, vous pouvez vous rendre ici : https://docs.google.com/forms/d/e/1FAIpQLSdZ_mXBFLzsgkrMHiyleDZSHxT-f2fFBGefrh-V8XghygSGjA/viewform?fbzx=4671588618657715000
 
