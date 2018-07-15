@@ -12,7 +12,7 @@ Il est possible de désactiver le remplacement des liens du Brikabrok directemen
 
 _Option désactivée de base dans la mise à jour 1.0.1_
 
-### Les macros que je crée avec le Brikabrok n'apparaissent pas dans mon interface des macros 👍 
+### Les macros que je crée avec le Brikabrok n'apparaissent pas dans mon interface des macros 🤔 
 
 
 Veuillez vérifier que vous avez toujours de la place dans vos macros de personnage ou de compte en fonction de l'option que vous avez choisi dans "Macros".
@@ -21,7 +21,7 @@ Veuillez vérifier que vous avez toujours de la place dans vos macros de personn
 
 _Disponible dès la version 1.0.2 ( un message d'erreur apparaîtra si vous n'avez plus de place )_
 
-### Les listes de base sont incomplètes, erronées,etc ... : ![]
+### Les listes de base sont incomplètes, erronées,etc ... :
 
 Comme dit dans le post forum, ces "listes" ne sont que des "placeholders" fait par des contributeurs de l'addon et sont sujettes à remplacement.
 
