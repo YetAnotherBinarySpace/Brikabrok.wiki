@@ -8,6 +8,8 @@ Le Brikabrok est destiné à remplacer TrinityAdmin, le module "liens" effectue 
 
 Il est possible de désactiver le remplacement des liens du Brikabrok directement dans les options.
 
+**Le Brikabrok** Aka "_Le tueur de TrinityAdmin_"
+
 ![](https://i.imgur.com/yIpkl8R.png)
 
 _Option désactivée de base dans la mise à jour 1.0.1_
