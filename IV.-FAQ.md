@@ -1,0 +1,22 @@
+Bienvenue dans la FAQ du Brikabrok, vous trouverez ici des réponses pouvant possiblement vous aider.
+
+
+### J'ai TrinityAdmin ainsi que le Brikabrok d'activé et j'ai une erreur du genre : ![](https://image.noelshack.com/fichiers/2018/28/6/1531584085-kuretar64-patched-2018-07-14-18-00-33.png)
+
+
+Le Brikabrok est destiné à remplacer TrinityAdmin, le module "liens" effectue les mêmes actions que celui-ci, ce qui peut causer un conflit lors de l'utilisation des deux !
+
+Il est possible de désactiver le remplacement des liens du Brikabrok directement dans les options.
+
+![](https://i.imgur.com/yIpkl8R.png)
+
+_Option désactivée de base dans la mise à jour 1.0.1_
+
+### Les macros que je crée avec le Brikabrok n'apparaissent pas dans mon interface des macros 👍 
+
+
+Veuillez vérifier que vous avez toujours de la place dans vos macros de personnage ou de compte en fonction de l'option que vous avez choisi dans "Macros".
+
+![](https://i.imgur.com/UKjUrDc.png)
+
+_Disponible dès la version 1.0.2_
