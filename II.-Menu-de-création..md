@@ -23,6 +23,10 @@ Rien de plus simple, tapez juste que ce que vous voulez mettre ici.
 ## Champ Contenu
 
 En ce qui concerne: les spells,cast,casttr,aura,spellviskit ; vous n'avez qu'à mettre l'id correspondant.
+( Vous pouvez récupérer l'id du spell en faisant /bkbconvert lien ; le lien est d'ailleurs obtenable en faisant shit+click sur un spell où bien en mettant directement le lien dans le champ) 
+
+![](https://i.imgur.com/rIe1ECN.png)
+
 En ce qui concerne les macros, même principe sauf que vous mettrez ici le contenu de votre macro.
 Exemple : `.te goldshire /tar Péon .np s Encore du travail ?`
 
