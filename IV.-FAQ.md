@@ -19,4 +19,4 @@ Veuillez vérifier que vous avez toujours de la place dans vos macros de personn
 
 ![](https://i.imgur.com/UKjUrDc.png)
 
-_Disponible dès la version 1.0.2_
+_Disponible dès la version 1.0.2 ( un message d'erreur apparaîtra si vous n'avez plus de place )_
