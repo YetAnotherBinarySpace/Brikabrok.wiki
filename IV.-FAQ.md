@@ -30,6 +30,7 @@ Comme dit dans le post forum, ces "listes" ne sont que des "placeholders" fait p
 # Les liens dans le chat n'apparaissent pas
 
 Veuillez vérifier que vous avez cette option d'activée dans Interface -> Addons -> Brikabrok -> Liens
+
 ![](https://i.imgur.com/Fm9JGHU.png)
 
 Si vous souhaitez contribuer aux nouvelles listes, vous pouvez vous rendre ici : https://docs.google.com/forms/d/e/1FAIpQLSdZ_mXBFLzsgkrMHiyleDZSHxT-f2fFBGefrh-V8XghygSGjA/viewform?fbzx=4671588618657715000
